@@ -1,5 +1,8 @@
 # DBMS — plain-language guide (University Database System)
 
+The longer study notes for this project. Commands run from the top folder of the repo.
+
+
 Five linked assignments that design one database and then query it.
 
 - **er-diagram.md** (Assignment 1) — the entities, relationships and cardinalities,
